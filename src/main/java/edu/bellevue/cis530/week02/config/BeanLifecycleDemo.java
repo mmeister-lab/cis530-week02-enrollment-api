@@ -43,6 +43,11 @@ public class BeanLifecycleDemo implements CommandLineRunner {
          * that prototype scope creates separate instances.*/
         System.out.println("Same bean instance: " + (bean1 == bean2));
 
+        /*Display the hash codes of the two bean instances
+         * to demonstrate prototype bean scope.*/
+        System.out.println("ApiInfoBean 1 hashCode: " + bean1.hashCode());
+        System.out.println("ApiInfoBean 2 hashCode: " + bean2.hashCode());
+
         /*Explicitly initiate destruction of the prototype
          * beans because Spring does not automatically
          * manage their destruction lifecycle.*/
